@@ -32,5 +32,5 @@ This project demonstrates routing, dynamic pages, and clean UI design.
 
    ```bash
    git clone https://github.com/Vandan-Bhangale/simple-blog.git
-   cd blog-app
+   cd blog
    ```
